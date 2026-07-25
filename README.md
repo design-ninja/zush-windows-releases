@@ -14,6 +14,9 @@ anonymously downloadable URL for every version.
 winget install Lirikpro.Zush
 ```
 
+`winget install zush` works too. If winget offers both this package and the Microsoft Store
+listing, pick the source explicitly: `winget install zush --source winget`.
+
 **Scoop**
 
 ```powershell
