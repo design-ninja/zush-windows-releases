@@ -3,12 +3,12 @@
   <metadata>
     <id>zush</id>
     <version>3.30.1.0</version>
-    <packageSourceUrl>https://github.com/design-ninja/zush-landing/tree/main/packaging/chocolatey/zush</packageSourceUrl>
+    <packageSourceUrl>https://github.com/design-ninja/zush-windows-releases/tree/main/packaging/chocolatey/zush</packageSourceUrl>
     <owners>zushapp</owners>
     <title>Zush</title>
     <authors>lirikpro</authors>
     <projectUrl>https://zushapp.com</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/design-ninja/zush-landing@c39f4685202b0b83a18e0727d080947e6d3cac9c/packaging/chocolatey/zush/icon.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/design-ninja/zush-windows-releases@fdb74c56c22f39b43e5d2e4a9139ca83fb8a92b6/packaging/chocolatey/zush/icon.png</iconUrl>
     <copyright>Copyright (c) 2026 lirik. All rights reserved.</copyright>
     <licenseUrl>https://zushapp.com/terms-of-service</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
